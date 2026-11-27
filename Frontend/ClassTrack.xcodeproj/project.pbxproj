@@ -1,0 +1,782 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00000000000000000000007A /* ClassTrack/App/AppRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000079 /* ClassTrack/App/AppRouter.swift */; };
+		00000000000000000000007C /* ClassTrack/App/ClassTrackApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000007B /* ClassTrack/App/ClassTrackApp.swift */; };
+		00000000000000000000007E /* ClassTrack/App/MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000007D /* ClassTrack/App/MainTabView.swift */; };
+		000000000000000000000080 /* ClassTrack/App/RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000007F /* ClassTrack/App/RootView.swift */; };
+		000000000000000000000082 /* ClassTrack/Components/CustomTextField.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000081 /* ClassTrack/Components/CustomTextField.swift */; };
+		000000000000000000000084 /* ClassTrack/Components/DashboardCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000083 /* ClassTrack/Components/DashboardCard.swift */; };
+		000000000000000000000086 /* ClassTrack/Components/EmptyStateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000085 /* ClassTrack/Components/EmptyStateView.swift */; };
+		000000000000000000000088 /* ClassTrack/Components/ErrorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000087 /* ClassTrack/Components/ErrorView.swift */; };
+		00000000000000000000008A /* ClassTrack/Components/LoadingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000089 /* ClassTrack/Components/LoadingView.swift */; };
+		00000000000000000000008C /* ClassTrack/Components/PrimaryButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000008B /* ClassTrack/Components/PrimaryButton.swift */; };
+		00000000000000000000008E /* ClassTrack/Components/StatusBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000008D /* ClassTrack/Components/StatusBadge.swift */; };
+		000000000000000000000090 /* ClassTrack/Core/Network/APIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000008F /* ClassTrack/Core/Network/APIClient.swift */; };
+		000000000000000000000092 /* ClassTrack/Core/Network/APIConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000091 /* ClassTrack/Core/Network/APIConfiguration.swift */; };
+		000000000000000000000094 /* ClassTrack/Core/Network/APIEndpoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000093 /* ClassTrack/Core/Network/APIEndpoint.swift */; };
+		000000000000000000000096 /* ClassTrack/Core/Network/APIError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000095 /* ClassTrack/Core/Network/APIError.swift */; };
+		000000000000000000000098 /* ClassTrack/Core/Network/APIResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000097 /* ClassTrack/Core/Network/APIResponse.swift */; };
+		00000000000000000000009A /* ClassTrack/Core/Network/HTTPMethod.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000099 /* ClassTrack/Core/Network/HTTPMethod.swift */; };
+		00000000000000000000009C /* ClassTrack/Core/Security/BiometricManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000009B /* ClassTrack/Core/Security/BiometricManager.swift */; };
+		00000000000000000000009E /* ClassTrack/Core/Security/KeychainManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000009D /* ClassTrack/Core/Security/KeychainManager.swift */; };
+		0000000000000000000000A0 /* ClassTrack/Core/Theme/AppColors.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000009F /* ClassTrack/Core/Theme/AppColors.swift */; };
+		0000000000000000000000A2 /* ClassTrack/Core/Theme/AppTypography.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000A1 /* ClassTrack/Core/Theme/AppTypography.swift */; };
+		0000000000000000000000A4 /* ClassTrack/Features/Attendance/Models/AttendanceModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000A3 /* ClassTrack/Features/Attendance/Models/AttendanceModels.swift */; };
+		0000000000000000000000A6 /* ClassTrack/Features/Attendance/ViewModels/AttendanceViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000A5 /* ClassTrack/Features/Attendance/ViewModels/AttendanceViewModel.swift */; };
+		0000000000000000000000A8 /* ClassTrack/Features/Attendance/Views/AttendanceHistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000A7 /* ClassTrack/Features/Attendance/Views/AttendanceHistoryView.swift */; };
+		0000000000000000000000AA /* ClassTrack/Features/Attendance/Views/AttendanceRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000A9 /* ClassTrack/Features/Attendance/Views/AttendanceRowView.swift */; };
+		0000000000000000000000AC /* ClassTrack/Features/Attendance/Views/AttendanceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000AB /* ClassTrack/Features/Attendance/Views/AttendanceView.swift */; };
+		0000000000000000000000AE /* ClassTrack/Features/Authentication/Models/AuthModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000AD /* ClassTrack/Features/Authentication/Models/AuthModels.swift */; };
+		0000000000000000000000B0 /* ClassTrack/Features/Authentication/ViewModels/AuthViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000AF /* ClassTrack/Features/Authentication/ViewModels/AuthViewModel.swift */; };
+		0000000000000000000000B2 /* ClassTrack/Features/Authentication/Views/BiometricLockView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000B1 /* ClassTrack/Features/Authentication/Views/BiometricLockView.swift */; };
+		0000000000000000000000B4 /* ClassTrack/Features/Authentication/Views/LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000B3 /* ClassTrack/Features/Authentication/Views/LoginView.swift */; };
+		0000000000000000000000B6 /* ClassTrack/Features/Authentication/Views/RegisterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000B5 /* ClassTrack/Features/Authentication/Views/RegisterView.swift */; };
+		0000000000000000000000B8 /* ClassTrack/Features/Dashboard/Models/DashboardModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000B7 /* ClassTrack/Features/Dashboard/Models/DashboardModels.swift */; };
+		0000000000000000000000BA /* ClassTrack/Features/Dashboard/ViewModels/DashboardViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000B9 /* ClassTrack/Features/Dashboard/ViewModels/DashboardViewModel.swift */; };
+		0000000000000000000000BC /* ClassTrack/Features/Dashboard/Views/DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000BB /* ClassTrack/Features/Dashboard/Views/DashboardView.swift */; };
+		0000000000000000000000BE /* ClassTrack/Features/Notes/Models/NoteModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000BD /* ClassTrack/Features/Notes/Models/NoteModels.swift */; };
+		0000000000000000000000C0 /* ClassTrack/Features/Notes/ViewModels/NotesViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000BF /* ClassTrack/Features/Notes/ViewModels/NotesViewModel.swift */; };
+		0000000000000000000000C2 /* ClassTrack/Features/Notes/Views/AddNoteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000C1 /* ClassTrack/Features/Notes/Views/AddNoteView.swift */; };
+		0000000000000000000000C4 /* ClassTrack/Features/Notes/Views/EditNoteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000C3 /* ClassTrack/Features/Notes/Views/EditNoteView.swift */; };
+		0000000000000000000000C6 /* ClassTrack/Features/Notes/Views/NotesListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000C5 /* ClassTrack/Features/Notes/Views/NotesListView.swift */; };
+		0000000000000000000000C8 /* ClassTrack/Features/Settings/Models/SettingsModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000C7 /* ClassTrack/Features/Settings/Models/SettingsModels.swift */; };
+		0000000000000000000000CA /* ClassTrack/Features/Settings/ViewModels/SettingsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000C9 /* ClassTrack/Features/Settings/ViewModels/SettingsViewModel.swift */; };
+		0000000000000000000000CC /* ClassTrack/Features/Settings/Views/SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000CB /* ClassTrack/Features/Settings/Views/SettingsView.swift */; };
+		0000000000000000000000CE /* ClassTrack/Features/Students/Models/StudentFormModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000CD /* ClassTrack/Features/Students/Models/StudentFormModels.swift */; };
+		0000000000000000000000D0 /* ClassTrack/Features/Students/ViewModels/AddStudentViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000CF /* ClassTrack/Features/Students/ViewModels/AddStudentViewModel.swift */; };
+		0000000000000000000000D2 /* ClassTrack/Features/Students/ViewModels/EditStudentViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000D1 /* ClassTrack/Features/Students/ViewModels/EditStudentViewModel.swift */; };
+		0000000000000000000000D4 /* ClassTrack/Features/Students/ViewModels/StudentDetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000D3 /* ClassTrack/Features/Students/ViewModels/StudentDetailViewModel.swift */; };
+		0000000000000000000000D6 /* ClassTrack/Features/Students/ViewModels/StudentListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000D5 /* ClassTrack/Features/Students/ViewModels/StudentListViewModel.swift */; };
+		0000000000000000000000D8 /* ClassTrack/Features/Students/Views/AddStudentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000D7 /* ClassTrack/Features/Students/Views/AddStudentView.swift */; };
+		0000000000000000000000DA /* ClassTrack/Features/Students/Views/EditStudentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000D9 /* ClassTrack/Features/Students/Views/EditStudentView.swift */; };
+		0000000000000000000000DC /* ClassTrack/Features/Students/Views/StudentDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000DB /* ClassTrack/Features/Students/Views/StudentDetailView.swift */; };
+		0000000000000000000000DE /* ClassTrack/Features/Students/Views/StudentFilterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000DD /* ClassTrack/Features/Students/Views/StudentFilterView.swift */; };
+		0000000000000000000000E0 /* ClassTrack/Features/Students/Views/StudentListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000DF /* ClassTrack/Features/Students/Views/StudentListView.swift */; };
+		0000000000000000000000E2 /* ClassTrack/Features/Students/Views/StudentRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000E1 /* ClassTrack/Features/Students/Views/StudentRowView.swift */; };
+		0000000000000000000000E4 /* ClassTrack/Models/Attendance.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000E3 /* ClassTrack/Models/Attendance.swift */; };
+		0000000000000000000000E6 /* ClassTrack/Models/AttendanceStatus.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000E5 /* ClassTrack/Models/AttendanceStatus.swift */; };
+		0000000000000000000000E8 /* ClassTrack/Models/DashboardSummary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000E7 /* ClassTrack/Models/DashboardSummary.swift */; };
+		0000000000000000000000EA /* ClassTrack/Models/ProgressNote.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000E9 /* ClassTrack/Models/ProgressNote.swift */; };
+		0000000000000000000000EC /* ClassTrack/Models/Student.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000EB /* ClassTrack/Models/Student.swift */; };
+		0000000000000000000000EE /* ClassTrack/Models/Teacher.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000ED /* ClassTrack/Models/Teacher.swift */; };
+		0000000000000000000000F0 /* ClassTrack/Services/AttendanceService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000EF /* ClassTrack/Services/AttendanceService.swift */; };
+		0000000000000000000000F2 /* ClassTrack/Services/AuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000F1 /* ClassTrack/Services/AuthService.swift */; };
+		0000000000000000000000F4 /* ClassTrack/Services/DashboardService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000F3 /* ClassTrack/Services/DashboardService.swift */; };
+		0000000000000000000000F6 /* ClassTrack/Services/NoteService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000F5 /* ClassTrack/Services/NoteService.swift */; };
+		0000000000000000000000F8 /* ClassTrack/Services/StudentService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000F7 /* ClassTrack/Services/StudentService.swift */; };
+		0000000000000000000000FA /* ClassTrack/Utilities/Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000F9 /* ClassTrack/Utilities/Constants.swift */; };
+		0000000000000000000000FC /* ClassTrack/Utilities/DateHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000FB /* ClassTrack/Utilities/DateHelper.swift */; };
+		0000000000000000000000FE /* ClassTrack/Utilities/Validators.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000FD /* ClassTrack/Utilities/Validators.swift */; };
+		000000000000000000000100 /* ClassTrack/Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000FF /* ClassTrack/Assets.xcassets */; };
+		000000000000000000000108 /* ClassTrackTests/ClassTrackTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000107 /* ClassTrackTests/ClassTrackTests.swift */; };
+		000000000000000000000112 /* ClassTrackUITests/ClassTrackUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000111 /* ClassTrackUITests/ClassTrackUITests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		000000000000000000000109 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 000000000000000000000065 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 00000000000000000000006D;
+			remoteInfo = ClassTrack;
+		};
+		000000000000000000000113 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 000000000000000000000065 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 00000000000000000000006D;
+			remoteInfo = ClassTrack;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		00000000000000000000006B /* Config/Debug.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Config/Debug.xcconfig; sourceTree = SOURCE_ROOT; };
+		00000000000000000000006C /* Config/Release.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Config/Release.xcconfig; sourceTree = SOURCE_ROOT; };
+		00000000000000000000006E /* ClassTrack.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; path = ClassTrack.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		000000000000000000000070 /* ClassTrackTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; path = ClassTrackTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		000000000000000000000072 /* ClassTrackUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; path = ClassTrackUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		000000000000000000000079 /* ClassTrack/App/AppRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/App/AppRouter.swift; sourceTree = SOURCE_ROOT; };
+		00000000000000000000007B /* ClassTrack/App/ClassTrackApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/App/ClassTrackApp.swift; sourceTree = SOURCE_ROOT; };
+		00000000000000000000007D /* ClassTrack/App/MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/App/MainTabView.swift; sourceTree = SOURCE_ROOT; };
+		00000000000000000000007F /* ClassTrack/App/RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/App/RootView.swift; sourceTree = SOURCE_ROOT; };
+		000000000000000000000081 /* ClassTrack/Components/CustomTextField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/Components/CustomTextField.swift; sourceTree = SOURCE_ROOT; };
+		000000000000000000000083 /* ClassTrack/Components/DashboardCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/Components/DashboardCard.swift; sourceTree = SOURCE_ROOT; };
+		000000000000000000000085 /* ClassTrack/Components/EmptyStateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/Components/EmptyStateView.swift; sourceTree = SOURCE_ROOT; };
+		000000000000000000000087 /* ClassTrack/Components/ErrorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/Components/ErrorView.swift; sourceTree = SOURCE_ROOT; };
+		000000000000000000000089 /* ClassTrack/Components/LoadingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/Components/LoadingView.swift; sourceTree = SOURCE_ROOT; };
+		00000000000000000000008B /* ClassTrack/Components/PrimaryButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/Components/PrimaryButton.swift; sourceTree = SOURCE_ROOT; };
+		00000000000000000000008D /* ClassTrack/Components/StatusBadge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/Components/StatusBadge.swift; sourceTree = SOURCE_ROOT; };
+		00000000000000000000008F /* ClassTrack/Core/Network/APIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/Core/Network/APIClient.swift; sourceTree = SOURCE_ROOT; };
+		000000000000000000000091 /* ClassTrack/Core/Network/APIConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/Core/Network/APIConfiguration.swift; sourceTree = SOURCE_ROOT; };
+		000000000000000000000093 /* ClassTrack/Core/Network/APIEndpoint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/Core/Network/APIEndpoint.swift; sourceTree = SOURCE_ROOT; };
+		000000000000000000000095 /* ClassTrack/Core/Network/APIError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/Core/Network/APIError.swift; sourceTree = SOURCE_ROOT; };
+		000000000000000000000097 /* ClassTrack/Core/Network/APIResponse.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/Core/Network/APIResponse.swift; sourceTree = SOURCE_ROOT; };
+		000000000000000000000099 /* ClassTrack/Core/Network/HTTPMethod.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/Core/Network/HTTPMethod.swift; sourceTree = SOURCE_ROOT; };
+		00000000000000000000009B /* ClassTrack/Core/Security/BiometricManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/Core/Security/BiometricManager.swift; sourceTree = SOURCE_ROOT; };
+		00000000000000000000009D /* ClassTrack/Core/Security/KeychainManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/Core/Security/KeychainManager.swift; sourceTree = SOURCE_ROOT; };
+		00000000000000000000009F /* ClassTrack/Core/Theme/AppColors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/Core/Theme/AppColors.swift; sourceTree = SOURCE_ROOT; };
+		0000000000000000000000A1 /* ClassTrack/Core/Theme/AppTypography.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/Core/Theme/AppTypography.swift; sourceTree = SOURCE_ROOT; };
+		0000000000000000000000A3 /* ClassTrack/Features/Attendance/Models/AttendanceModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/Features/Attendance/Models/AttendanceModels.swift; sourceTree = SOURCE_ROOT; };
+		0000000000000000000000A5 /* ClassTrack/Features/Attendance/ViewModels/AttendanceViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/Features/Attendance/ViewModels/AttendanceViewModel.swift; sourceTree = SOURCE_ROOT; };
+		0000000000000000000000A7 /* ClassTrack/Features/Attendance/Views/AttendanceHistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/Features/Attendance/Views/AttendanceHistoryView.swift; sourceTree = SOURCE_ROOT; };
+		0000000000000000000000A9 /* ClassTrack/Features/Attendance/Views/AttendanceRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/Features/Attendance/Views/AttendanceRowView.swift; sourceTree = SOURCE_ROOT; };
+		0000000000000000000000AB /* ClassTrack/Features/Attendance/Views/AttendanceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/Features/Attendance/Views/AttendanceView.swift; sourceTree = SOURCE_ROOT; };
+		0000000000000000000000AD /* ClassTrack/Features/Authentication/Models/AuthModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/Features/Authentication/Models/AuthModels.swift; sourceTree = SOURCE_ROOT; };
+		0000000000000000000000AF /* ClassTrack/Features/Authentication/ViewModels/AuthViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/Features/Authentication/ViewModels/AuthViewModel.swift; sourceTree = SOURCE_ROOT; };
+		0000000000000000000000B1 /* ClassTrack/Features/Authentication/Views/BiometricLockView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/Features/Authentication/Views/BiometricLockView.swift; sourceTree = SOURCE_ROOT; };
+		0000000000000000000000B3 /* ClassTrack/Features/Authentication/Views/LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/Features/Authentication/Views/LoginView.swift; sourceTree = SOURCE_ROOT; };
+		0000000000000000000000B5 /* ClassTrack/Features/Authentication/Views/RegisterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/Features/Authentication/Views/RegisterView.swift; sourceTree = SOURCE_ROOT; };
+		0000000000000000000000B7 /* ClassTrack/Features/Dashboard/Models/DashboardModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/Features/Dashboard/Models/DashboardModels.swift; sourceTree = SOURCE_ROOT; };
+		0000000000000000000000B9 /* ClassTrack/Features/Dashboard/ViewModels/DashboardViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/Features/Dashboard/ViewModels/DashboardViewModel.swift; sourceTree = SOURCE_ROOT; };
+		0000000000000000000000BB /* ClassTrack/Features/Dashboard/Views/DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/Features/Dashboard/Views/DashboardView.swift; sourceTree = SOURCE_ROOT; };
+		0000000000000000000000BD /* ClassTrack/Features/Notes/Models/NoteModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/Features/Notes/Models/NoteModels.swift; sourceTree = SOURCE_ROOT; };
+		0000000000000000000000BF /* ClassTrack/Features/Notes/ViewModels/NotesViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/Features/Notes/ViewModels/NotesViewModel.swift; sourceTree = SOURCE_ROOT; };
+		0000000000000000000000C1 /* ClassTrack/Features/Notes/Views/AddNoteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/Features/Notes/Views/AddNoteView.swift; sourceTree = SOURCE_ROOT; };
+		0000000000000000000000C3 /* ClassTrack/Features/Notes/Views/EditNoteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/Features/Notes/Views/EditNoteView.swift; sourceTree = SOURCE_ROOT; };
+		0000000000000000000000C5 /* ClassTrack/Features/Notes/Views/NotesListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/Features/Notes/Views/NotesListView.swift; sourceTree = SOURCE_ROOT; };
+		0000000000000000000000C7 /* ClassTrack/Features/Settings/Models/SettingsModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/Features/Settings/Models/SettingsModels.swift; sourceTree = SOURCE_ROOT; };
+		0000000000000000000000C9 /* ClassTrack/Features/Settings/ViewModels/SettingsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/Features/Settings/ViewModels/SettingsViewModel.swift; sourceTree = SOURCE_ROOT; };
+		0000000000000000000000CB /* ClassTrack/Features/Settings/Views/SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/Features/Settings/Views/SettingsView.swift; sourceTree = SOURCE_ROOT; };
+		0000000000000000000000CD /* ClassTrack/Features/Students/Models/StudentFormModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/Features/Students/Models/StudentFormModels.swift; sourceTree = SOURCE_ROOT; };
+		0000000000000000000000CF /* ClassTrack/Features/Students/ViewModels/AddStudentViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/Features/Students/ViewModels/AddStudentViewModel.swift; sourceTree = SOURCE_ROOT; };
+		0000000000000000000000D1 /* ClassTrack/Features/Students/ViewModels/EditStudentViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/Features/Students/ViewModels/EditStudentViewModel.swift; sourceTree = SOURCE_ROOT; };
+		0000000000000000000000D3 /* ClassTrack/Features/Students/ViewModels/StudentDetailViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/Features/Students/ViewModels/StudentDetailViewModel.swift; sourceTree = SOURCE_ROOT; };
+		0000000000000000000000D5 /* ClassTrack/Features/Students/ViewModels/StudentListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/Features/Students/ViewModels/StudentListViewModel.swift; sourceTree = SOURCE_ROOT; };
+		0000000000000000000000D7 /* ClassTrack/Features/Students/Views/AddStudentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/Features/Students/Views/AddStudentView.swift; sourceTree = SOURCE_ROOT; };
+		0000000000000000000000D9 /* ClassTrack/Features/Students/Views/EditStudentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/Features/Students/Views/EditStudentView.swift; sourceTree = SOURCE_ROOT; };
+		0000000000000000000000DB /* ClassTrack/Features/Students/Views/StudentDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/Features/Students/Views/StudentDetailView.swift; sourceTree = SOURCE_ROOT; };
+		0000000000000000000000DD /* ClassTrack/Features/Students/Views/StudentFilterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/Features/Students/Views/StudentFilterView.swift; sourceTree = SOURCE_ROOT; };
+		0000000000000000000000DF /* ClassTrack/Features/Students/Views/StudentListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/Features/Students/Views/StudentListView.swift; sourceTree = SOURCE_ROOT; };
+		0000000000000000000000E1 /* ClassTrack/Features/Students/Views/StudentRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/Features/Students/Views/StudentRowView.swift; sourceTree = SOURCE_ROOT; };
+		0000000000000000000000E3 /* ClassTrack/Models/Attendance.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/Models/Attendance.swift; sourceTree = SOURCE_ROOT; };
+		0000000000000000000000E5 /* ClassTrack/Models/AttendanceStatus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/Models/AttendanceStatus.swift; sourceTree = SOURCE_ROOT; };
+		0000000000000000000000E7 /* ClassTrack/Models/DashboardSummary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/Models/DashboardSummary.swift; sourceTree = SOURCE_ROOT; };
+		0000000000000000000000E9 /* ClassTrack/Models/ProgressNote.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/Models/ProgressNote.swift; sourceTree = SOURCE_ROOT; };
+		0000000000000000000000EB /* ClassTrack/Models/Student.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/Models/Student.swift; sourceTree = SOURCE_ROOT; };
+		0000000000000000000000ED /* ClassTrack/Models/Teacher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/Models/Teacher.swift; sourceTree = SOURCE_ROOT; };
+		0000000000000000000000EF /* ClassTrack/Services/AttendanceService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/Services/AttendanceService.swift; sourceTree = SOURCE_ROOT; };
+		0000000000000000000000F1 /* ClassTrack/Services/AuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/Services/AuthService.swift; sourceTree = SOURCE_ROOT; };
+		0000000000000000000000F3 /* ClassTrack/Services/DashboardService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/Services/DashboardService.swift; sourceTree = SOURCE_ROOT; };
+		0000000000000000000000F5 /* ClassTrack/Services/NoteService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/Services/NoteService.swift; sourceTree = SOURCE_ROOT; };
+		0000000000000000000000F7 /* ClassTrack/Services/StudentService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/Services/StudentService.swift; sourceTree = SOURCE_ROOT; };
+		0000000000000000000000F9 /* ClassTrack/Utilities/Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/Utilities/Constants.swift; sourceTree = SOURCE_ROOT; };
+		0000000000000000000000FB /* ClassTrack/Utilities/DateHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/Utilities/DateHelper.swift; sourceTree = SOURCE_ROOT; };
+		0000000000000000000000FD /* ClassTrack/Utilities/Validators.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrack/Utilities/Validators.swift; sourceTree = SOURCE_ROOT; };
+		0000000000000000000000FF /* ClassTrack/Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = ClassTrack/Assets.xcassets; sourceTree = SOURCE_ROOT; };
+		000000000000000000000107 /* ClassTrackTests/ClassTrackTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrackTests/ClassTrackTests.swift; sourceTree = SOURCE_ROOT; };
+		000000000000000000000111 /* ClassTrackUITests/ClassTrackUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassTrackUITests/ClassTrackUITests.swift; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		000000000000000000000075 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000103 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00000000000000000000010D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		000000000000000000000066 = {
+			isa = PBXGroup;
+			children = (
+				00000000000000000000006B /* Config/Debug.xcconfig */,
+				00000000000000000000006C /* Config/Release.xcconfig */,
+				000000000000000000000079 /* ClassTrack/App/AppRouter.swift */,
+				00000000000000000000007B /* ClassTrack/App/ClassTrackApp.swift */,
+				00000000000000000000007D /* ClassTrack/App/MainTabView.swift */,
+				00000000000000000000007F /* ClassTrack/App/RootView.swift */,
+				000000000000000000000081 /* ClassTrack/Components/CustomTextField.swift */,
+				000000000000000000000083 /* ClassTrack/Components/DashboardCard.swift */,
+				000000000000000000000085 /* ClassTrack/Components/EmptyStateView.swift */,
+				000000000000000000000087 /* ClassTrack/Components/ErrorView.swift */,
+				000000000000000000000089 /* ClassTrack/Components/LoadingView.swift */,
+				00000000000000000000008B /* ClassTrack/Components/PrimaryButton.swift */,
+				00000000000000000000008D /* ClassTrack/Components/StatusBadge.swift */,
+				00000000000000000000008F /* ClassTrack/Core/Network/APIClient.swift */,
+				000000000000000000000091 /* ClassTrack/Core/Network/APIConfiguration.swift */,
+				000000000000000000000093 /* ClassTrack/Core/Network/APIEndpoint.swift */,
+				000000000000000000000095 /* ClassTrack/Core/Network/APIError.swift */,
+				000000000000000000000097 /* ClassTrack/Core/Network/APIResponse.swift */,
+				000000000000000000000099 /* ClassTrack/Core/Network/HTTPMethod.swift */,
+				00000000000000000000009B /* ClassTrack/Core/Security/BiometricManager.swift */,
+				00000000000000000000009D /* ClassTrack/Core/Security/KeychainManager.swift */,
+				00000000000000000000009F /* ClassTrack/Core/Theme/AppColors.swift */,
+				0000000000000000000000A1 /* ClassTrack/Core/Theme/AppTypography.swift */,
+				0000000000000000000000A3 /* ClassTrack/Features/Attendance/Models/AttendanceModels.swift */,
+				0000000000000000000000A5 /* ClassTrack/Features/Attendance/ViewModels/AttendanceViewModel.swift */,
+				0000000000000000000000A7 /* ClassTrack/Features/Attendance/Views/AttendanceHistoryView.swift */,
+				0000000000000000000000A9 /* ClassTrack/Features/Attendance/Views/AttendanceRowView.swift */,
+				0000000000000000000000AB /* ClassTrack/Features/Attendance/Views/AttendanceView.swift */,
+				0000000000000000000000AD /* ClassTrack/Features/Authentication/Models/AuthModels.swift */,
+				0000000000000000000000AF /* ClassTrack/Features/Authentication/ViewModels/AuthViewModel.swift */,
+				0000000000000000000000B1 /* ClassTrack/Features/Authentication/Views/BiometricLockView.swift */,
+				0000000000000000000000B3 /* ClassTrack/Features/Authentication/Views/LoginView.swift */,
+				0000000000000000000000B5 /* ClassTrack/Features/Authentication/Views/RegisterView.swift */,
+				0000000000000000000000B7 /* ClassTrack/Features/Dashboard/Models/DashboardModels.swift */,
+				0000000000000000000000B9 /* ClassTrack/Features/Dashboard/ViewModels/DashboardViewModel.swift */,
+				0000000000000000000000BB /* ClassTrack/Features/Dashboard/Views/DashboardView.swift */,
+				0000000000000000000000BD /* ClassTrack/Features/Notes/Models/NoteModels.swift */,
+				0000000000000000000000BF /* ClassTrack/Features/Notes/ViewModels/NotesViewModel.swift */,
+				0000000000000000000000C1 /* ClassTrack/Features/Notes/Views/AddNoteView.swift */,
+				0000000000000000000000C3 /* ClassTrack/Features/Notes/Views/EditNoteView.swift */,
+				0000000000000000000000C5 /* ClassTrack/Features/Notes/Views/NotesListView.swift */,
+				0000000000000000000000C7 /* ClassTrack/Features/Settings/Models/SettingsModels.swift */,
+				0000000000000000000000C9 /* ClassTrack/Features/Settings/ViewModels/SettingsViewModel.swift */,
+				0000000000000000000000CB /* ClassTrack/Features/Settings/Views/SettingsView.swift */,
+				0000000000000000000000CD /* ClassTrack/Features/Students/Models/StudentFormModels.swift */,
+				0000000000000000000000CF /* ClassTrack/Features/Students/ViewModels/AddStudentViewModel.swift */,
+				0000000000000000000000D1 /* ClassTrack/Features/Students/ViewModels/EditStudentViewModel.swift */,
+				0000000000000000000000D3 /* ClassTrack/Features/Students/ViewModels/StudentDetailViewModel.swift */,
+				0000000000000000000000D5 /* ClassTrack/Features/Students/ViewModels/StudentListViewModel.swift */,
+				0000000000000000000000D7 /* ClassTrack/Features/Students/Views/AddStudentView.swift */,
+				0000000000000000000000D9 /* ClassTrack/Features/Students/Views/EditStudentView.swift */,
+				0000000000000000000000DB /* ClassTrack/Features/Students/Views/StudentDetailView.swift */,
+				0000000000000000000000DD /* ClassTrack/Features/Students/Views/StudentFilterView.swift */,
+				0000000000000000000000DF /* ClassTrack/Features/Students/Views/StudentListView.swift */,
+				0000000000000000000000E1 /* ClassTrack/Features/Students/Views/StudentRowView.swift */,
+				0000000000000000000000E3 /* ClassTrack/Models/Attendance.swift */,
+				0000000000000000000000E5 /* ClassTrack/Models/AttendanceStatus.swift */,
+				0000000000000000000000E7 /* ClassTrack/Models/DashboardSummary.swift */,
+				0000000000000000000000E9 /* ClassTrack/Models/ProgressNote.swift */,
+				0000000000000000000000EB /* ClassTrack/Models/Student.swift */,
+				0000000000000000000000ED /* ClassTrack/Models/Teacher.swift */,
+				0000000000000000000000EF /* ClassTrack/Services/AttendanceService.swift */,
+				0000000000000000000000F1 /* ClassTrack/Services/AuthService.swift */,
+				0000000000000000000000F3 /* ClassTrack/Services/DashboardService.swift */,
+				0000000000000000000000F5 /* ClassTrack/Services/NoteService.swift */,
+				0000000000000000000000F7 /* ClassTrack/Services/StudentService.swift */,
+				0000000000000000000000F9 /* ClassTrack/Utilities/Constants.swift */,
+				0000000000000000000000FB /* ClassTrack/Utilities/DateHelper.swift */,
+				0000000000000000000000FD /* ClassTrack/Utilities/Validators.swift */,
+				0000000000000000000000FF /* ClassTrack/Assets.xcassets */,
+				000000000000000000000107 /* ClassTrackTests/ClassTrackTests.swift */,
+				000000000000000000000111 /* ClassTrackUITests/ClassTrackUITests.swift */,
+				000000000000000000000067 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		000000000000000000000067 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000070 /* ClassTrackTests.xctest */,
+				00000000000000000000006E /* ClassTrack.app */,
+				000000000000000000000072 /* ClassTrackUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		00000000000000000000006D /* ClassTrack */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000000000076 /* Build configuration list for PBXNativeTarget "ClassTrack" */;
+			buildPhases = (
+				000000000000000000000073 /* Sources */,
+				000000000000000000000075 /* Frameworks */,
+				000000000000000000000074 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ClassTrack;
+			productName = ClassTrack;
+			productReference = 00000000000000000000006E /* ClassTrack.app */;
+			productType = "com.apple.product-type.application";
+		};
+		00000000000000000000006F /* ClassTrackTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000000000104 /* Build configuration list for PBXNativeTarget "ClassTrackTests" */;
+			buildPhases = (
+				000000000000000000000101 /* Sources */,
+				000000000000000000000103 /* Frameworks */,
+				000000000000000000000102 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				00000000000000000000010A /* PBXTargetDependency */,
+			);
+			name = ClassTrackTests;
+			productName = ClassTrackTests;
+			productReference = 000000000000000000000070 /* ClassTrackTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		000000000000000000000071 /* ClassTrackUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 00000000000000000000010E /* Build configuration list for PBXNativeTarget "ClassTrackUITests" */;
+			buildPhases = (
+				00000000000000000000010B /* Sources */,
+				00000000000000000000010D /* Frameworks */,
+				00000000000000000000010C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				000000000000000000000114 /* PBXTargetDependency */,
+			);
+			name = ClassTrackUITests;
+			productName = ClassTrackUITests;
+			productReference = 000000000000000000000072 /* ClassTrackUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		000000000000000000000065 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2720;
+			};
+			buildConfigurationList = 000000000000000000000068 /* Build configuration list for PBXProject "ClassTrack" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 000000000000000000000066;
+			productRefGroup = 000000000000000000000067 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				00000000000000000000006F /* ClassTrackTests */,
+				00000000000000000000006D /* ClassTrack */,
+				000000000000000000000071 /* ClassTrackUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		000000000000000000000074 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000100 /* ClassTrack/Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000102 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00000000000000000000010C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		000000000000000000000073 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				00000000000000000000007A /* ClassTrack/App/AppRouter.swift in Sources */,
+				00000000000000000000007C /* ClassTrack/App/ClassTrackApp.swift in Sources */,
+				00000000000000000000007E /* ClassTrack/App/MainTabView.swift in Sources */,
+				000000000000000000000080 /* ClassTrack/App/RootView.swift in Sources */,
+				000000000000000000000082 /* ClassTrack/Components/CustomTextField.swift in Sources */,
+				000000000000000000000084 /* ClassTrack/Components/DashboardCard.swift in Sources */,
+				000000000000000000000086 /* ClassTrack/Components/EmptyStateView.swift in Sources */,
+				000000000000000000000088 /* ClassTrack/Components/ErrorView.swift in Sources */,
+				00000000000000000000008A /* ClassTrack/Components/LoadingView.swift in Sources */,
+				00000000000000000000008C /* ClassTrack/Components/PrimaryButton.swift in Sources */,
+				00000000000000000000008E /* ClassTrack/Components/StatusBadge.swift in Sources */,
+				000000000000000000000090 /* ClassTrack/Core/Network/APIClient.swift in Sources */,
+				000000000000000000000092 /* ClassTrack/Core/Network/APIConfiguration.swift in Sources */,
+				000000000000000000000094 /* ClassTrack/Core/Network/APIEndpoint.swift in Sources */,
+				000000000000000000000096 /* ClassTrack/Core/Network/APIError.swift in Sources */,
+				000000000000000000000098 /* ClassTrack/Core/Network/APIResponse.swift in Sources */,
+				00000000000000000000009A /* ClassTrack/Core/Network/HTTPMethod.swift in Sources */,
+				00000000000000000000009C /* ClassTrack/Core/Security/BiometricManager.swift in Sources */,
+				00000000000000000000009E /* ClassTrack/Core/Security/KeychainManager.swift in Sources */,
+				0000000000000000000000A0 /* ClassTrack/Core/Theme/AppColors.swift in Sources */,
+				0000000000000000000000A2 /* ClassTrack/Core/Theme/AppTypography.swift in Sources */,
+				0000000000000000000000A4 /* ClassTrack/Features/Attendance/Models/AttendanceModels.swift in Sources */,
+				0000000000000000000000A6 /* ClassTrack/Features/Attendance/ViewModels/AttendanceViewModel.swift in Sources */,
+				0000000000000000000000A8 /* ClassTrack/Features/Attendance/Views/AttendanceHistoryView.swift in Sources */,
+				0000000000000000000000AA /* ClassTrack/Features/Attendance/Views/AttendanceRowView.swift in Sources */,
+				0000000000000000000000AC /* ClassTrack/Features/Attendance/Views/AttendanceView.swift in Sources */,
+				0000000000000000000000AE /* ClassTrack/Features/Authentication/Models/AuthModels.swift in Sources */,
+				0000000000000000000000B0 /* ClassTrack/Features/Authentication/ViewModels/AuthViewModel.swift in Sources */,
+				0000000000000000000000B2 /* ClassTrack/Features/Authentication/Views/BiometricLockView.swift in Sources */,
+				0000000000000000000000B4 /* ClassTrack/Features/Authentication/Views/LoginView.swift in Sources */,
+				0000000000000000000000B6 /* ClassTrack/Features/Authentication/Views/RegisterView.swift in Sources */,
+				0000000000000000000000B8 /* ClassTrack/Features/Dashboard/Models/DashboardModels.swift in Sources */,
+				0000000000000000000000BA /* ClassTrack/Features/Dashboard/ViewModels/DashboardViewModel.swift in Sources */,
+				0000000000000000000000BC /* ClassTrack/Features/Dashboard/Views/DashboardView.swift in Sources */,
+				0000000000000000000000BE /* ClassTrack/Features/Notes/Models/NoteModels.swift in Sources */,
+				0000000000000000000000C0 /* ClassTrack/Features/Notes/ViewModels/NotesViewModel.swift in Sources */,
+				0000000000000000000000C2 /* ClassTrack/Features/Notes/Views/AddNoteView.swift in Sources */,
+				0000000000000000000000C4 /* ClassTrack/Features/Notes/Views/EditNoteView.swift in Sources */,
+				0000000000000000000000C6 /* ClassTrack/Features/Notes/Views/NotesListView.swift in Sources */,
+				0000000000000000000000C8 /* ClassTrack/Features/Settings/Models/SettingsModels.swift in Sources */,
+				0000000000000000000000CA /* ClassTrack/Features/Settings/ViewModels/SettingsViewModel.swift in Sources */,
+				0000000000000000000000CC /* ClassTrack/Features/Settings/Views/SettingsView.swift in Sources */,
+				0000000000000000000000CE /* ClassTrack/Features/Students/Models/StudentFormModels.swift in Sources */,
+				0000000000000000000000D0 /* ClassTrack/Features/Students/ViewModels/AddStudentViewModel.swift in Sources */,
+				0000000000000000000000D2 /* ClassTrack/Features/Students/ViewModels/EditStudentViewModel.swift in Sources */,
+				0000000000000000000000D4 /* ClassTrack/Features/Students/ViewModels/StudentDetailViewModel.swift in Sources */,
+				0000000000000000000000D6 /* ClassTrack/Features/Students/ViewModels/StudentListViewModel.swift in Sources */,
+				0000000000000000000000D8 /* ClassTrack/Features/Students/Views/AddStudentView.swift in Sources */,
+				0000000000000000000000DA /* ClassTrack/Features/Students/Views/EditStudentView.swift in Sources */,
+				0000000000000000000000DC /* ClassTrack/Features/Students/Views/StudentDetailView.swift in Sources */,
+				0000000000000000000000DE /* ClassTrack/Features/Students/Views/StudentFilterView.swift in Sources */,
+				0000000000000000000000E0 /* ClassTrack/Features/Students/Views/StudentListView.swift in Sources */,
+				0000000000000000000000E2 /* ClassTrack/Features/Students/Views/StudentRowView.swift in Sources */,
+				0000000000000000000000E4 /* ClassTrack/Models/Attendance.swift in Sources */,
+				0000000000000000000000E6 /* ClassTrack/Models/AttendanceStatus.swift in Sources */,
+				0000000000000000000000E8 /* ClassTrack/Models/DashboardSummary.swift in Sources */,
+				0000000000000000000000EA /* ClassTrack/Models/ProgressNote.swift in Sources */,
+				0000000000000000000000EC /* ClassTrack/Models/Student.swift in Sources */,
+				0000000000000000000000EE /* ClassTrack/Models/Teacher.swift in Sources */,
+				0000000000000000000000F0 /* ClassTrack/Services/AttendanceService.swift in Sources */,
+				0000000000000000000000F2 /* ClassTrack/Services/AuthService.swift in Sources */,
+				0000000000000000000000F4 /* ClassTrack/Services/DashboardService.swift in Sources */,
+				0000000000000000000000F6 /* ClassTrack/Services/NoteService.swift in Sources */,
+				0000000000000000000000F8 /* ClassTrack/Services/StudentService.swift in Sources */,
+				0000000000000000000000FA /* ClassTrack/Utilities/Constants.swift in Sources */,
+				0000000000000000000000FC /* ClassTrack/Utilities/DateHelper.swift in Sources */,
+				0000000000000000000000FE /* ClassTrack/Utilities/Validators.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000101 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000108 /* ClassTrackTests/ClassTrackTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00000000000000000000010B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000112 /* ClassTrackUITests/ClassTrackUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		00000000000000000000010A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 00000000000000000000006D /* ClassTrack */;
+			targetProxy = 000000000000000000000109 /* PBXContainerItemProxy */;
+		};
+		000000000000000000000114 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 00000000000000000000006D /* ClassTrack */;
+			targetProxy = 000000000000000000000113 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		000000000000000000000069 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		00000000000000000000006A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		000000000000000000000077 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 00000000000000000000006B /* Config/Debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.classtrack.ClassTrack;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		000000000000000000000078 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 00000000000000000000006C /* Config/Release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.classtrack.ClassTrack;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		000000000000000000000105 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.classtrack.ClassTrackTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ClassTrack.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ClassTrack";
+			};
+			name = Debug;
+		};
+		000000000000000000000106 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.classtrack.ClassTrackTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ClassTrack.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ClassTrack";
+			};
+			name = Release;
+		};
+		00000000000000000000010F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.classtrack.ClassTrackUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = ClassTrack;
+			};
+			name = Debug;
+		};
+		000000000000000000000110 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.classtrack.ClassTrackUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = ClassTrack;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		000000000000000000000068 /* Build configuration list for PBXProject "ClassTrack" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000069 /* Debug */,
+				00000000000000000000006A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		000000000000000000000076 /* Build configuration list for PBXNativeTarget "ClassTrack" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000077 /* Debug */,
+				000000000000000000000078 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		000000000000000000000104 /* Build configuration list for PBXNativeTarget "ClassTrackTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000105 /* Debug */,
+				000000000000000000000106 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		00000000000000000000010E /* Build configuration list for PBXNativeTarget "ClassTrackUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00000000000000000000010F /* Debug */,
+				000000000000000000000110 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 000000000000000000000065 /* Project object */;
+}
